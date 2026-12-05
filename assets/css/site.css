@@ -622,3 +622,8 @@ h3{letter-spacing:-.005em}
 @media (max-width:480px){h1,.hero h1,.page-hero h1{font-size:1.3rem}}
 .about-copy .year-big,.year-big{font-size:clamp(3.5rem,5.6vw,5.5rem);max-width:100%}
 @media (max-width:1080px){.about-copy .year-big,.year-big{font-size:clamp(4rem,16vw,6rem)}}
+@media (max-width:480px){
+  h1,.hero h1,.page-hero h1{font-size:1.6rem;line-height:1.12}
+  h3,.feat h3,.prod h3,.spec h3{font-size:1.125rem}
+  .svc-rest .svc h3{font-size:1rem}
+}
