@@ -583,3 +583,14 @@ p{max-width:64ch;text-wrap:pretty}
 @media (max-width:380px){h1,.hero h1,.page-hero h1{font-size:1.75rem}}
 .site-footer .logo{display:inline-flex;flex-direction:column;gap:4px}
 .site-footer .logo span{font:500 .8125rem/1 var(--f-mono);letter-spacing:.08em;text-transform:uppercase;color:var(--accent-on-dark)}
+@media (max-width:1080px){
+  .site-header{backdrop-filter:none;-webkit-backdrop-filter:none;background:var(--paper)}
+  .nav{height:calc(100dvh - var(--header-h));z-index:49}
+  .nav-foot a{color:#fff}
+}
+@media (max-width:1080px){
+  .nav-foot .btn{font:600 1.0625rem/1 var(--f-body);letter-spacing:0;border-bottom:0;padding:0 24px;margin-bottom:var(--s-3);justify-content:center}
+}
+@media (max-width:1080px){
+  .nav .nav-foot a.btn{display:inline-flex;align-items:center;gap:10px;min-height:58px;padding:0 24px;font:600 1.0625rem/1 var(--f-body);letter-spacing:0;border-bottom:0;background:var(--accent);color:#fff}
+}
