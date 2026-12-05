@@ -555,7 +555,6 @@ p{max-width:64ch;text-wrap:pretty}
   .spec{min-height:340px;padding:var(--s-5)}
   .cat-mini{grid-template-columns:1fr}
   .year-big{font-size:clamp(4.5rem,22vw,6.5rem)}
-  body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
   .callbar{position:fixed;left:0;right:0;bottom:0;z-index:45;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:calc(60px + env(safe-area-inset-bottom));padding:0 var(--gutter) env(safe-area-inset-bottom);background:var(--accent);color:#fff;text-decoration:none;font-weight:600;font-size:1.0625rem;box-shadow:0 -6px 24px rgba(16,18,20,.18)}
   .callbar svg{width:22px;height:22px;flex:none}
   .callbar span{margin-right:auto;margin-left:10px}
