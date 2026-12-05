@@ -594,3 +594,11 @@ p{max-width:64ch;text-wrap:pretty}
 @media (max-width:1080px){
   .nav .nav-foot a.btn{display:inline-flex;align-items:center;gap:10px;min-height:58px;padding:0 24px;font:600 1.0625rem/1 var(--f-body);letter-spacing:0;border-bottom:0;background:var(--accent);color:#fff}
 }
+
+/* hero: a fotó natív méretben (forrás 858 px), mellette a tények */
+@media (min-width:1081px){
+  .hero-media{display:grid;grid-template-columns:1fr minmax(0,860px);gap:var(--s-7);align-items:end}
+  .hero-media figure{aspect-ratio:858/387;border-radius:var(--r-img) var(--r-img) 0 0}
+  .hero-media figure::after{display:none}
+  .hero-facts{position:static;display:grid;grid-template-columns:1fr;justify-content:start;gap:var(--s-5);padding:0 0 var(--s-6);color:#fff}
+}
