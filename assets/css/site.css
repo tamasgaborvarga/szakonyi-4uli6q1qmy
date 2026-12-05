@@ -579,5 +579,5 @@ p{max-width:64ch;text-wrap:pretty}
 }
 
 /* logó: egysoros szójel */
-.logo b{white-space:nowrap;font-stretch:108%;letter-spacing:-.025em}
+.logo b{text-transform:uppercase;white-space:nowrap;font-stretch:108%;letter-spacing:-.025em}
 @media (max-width:380px){h1,.hero h1,.page-hero h1{font-size:1.75rem}}
