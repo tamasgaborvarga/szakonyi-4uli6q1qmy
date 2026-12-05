@@ -39,7 +39,7 @@
   --f-mono:"PlexMono",ui-monospace,Consolas,monospace;
 
   --s-1:4px;--s-2:8px;--s-3:12px;--s-4:16px;--s-5:24px;--s-6:32px;--s-7:48px;--s-8:64px;--s-9:80px;--s-10:112px;--s-11:144px;
-  --r-sm:4px;--r-btn:6px;--r-img:8px;--r-panel:10px;--r-lg:12px;
+  --r-sm:4px;--r-btn:6px;--r-img:8px;--r-panel:8px;--r-lg:8px;
   --shadow-1:0 1px 2px rgba(16,18,20,.06),0 4px 14px rgba(16,18,20,.06);
   --shadow-2:0 2px 4px rgba(16,18,20,.08),0 18px 40px rgba(16,18,20,.14);
   --container:1360px;
@@ -71,7 +71,7 @@ button{font:inherit;color:inherit}
 .sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 
 .container{width:100%;max-width:calc(var(--container) + var(--gutter)*2);margin-inline:auto;padding-inline:var(--gutter)}
-.section{padding-block:clamp(72px,9vw,144px)}
+.section{padding-block:clamp(64px,8vw,120px)}
 .section--tight{padding-block:clamp(56px,6vw,96px)}
 .on-dark{background:var(--ink-1);color:var(--text-dark)}
 .on-dark--deep{background:var(--ink-0)}
@@ -79,10 +79,10 @@ button{font:inherit;color:inherit}
 
 /* ---------- tipográfia ---------- */
 .display,h1,h2,h3{font-family:var(--f-display);font-stretch:108%;font-weight:700;letter-spacing:-.022em;line-height:1.04;text-wrap:balance}
-h1{font-size:clamp(2.5rem,6.6vw,5.75rem);font-weight:750;letter-spacing:-.03em;line-height:.98}
-h2{font-size:clamp(2rem,4.4vw,3.625rem)}
+h1{font-size:clamp(2.25rem,5.2vw,4.75rem);font-weight:750;letter-spacing:-.03em;line-height:1}
+h2{font-size:clamp(1.75rem,3.5vw,2.875rem);line-height:1.06}
 h3{font-size:clamp(1.25rem,1.8vw,1.625rem);line-height:1.15;letter-spacing:-.012em}
-.lede{font-size:clamp(1.125rem,1.5vw,1.3125rem);line-height:1.55;color:var(--text-2);max-width:56ch;text-wrap:pretty}
+.lede{font-size:clamp(1.0625rem,1.3vw,1.1875rem);line-height:1.6;color:var(--text-2);max-width:50ch;text-wrap:pretty}
 .on-dark .lede{color:var(--text-dark-2)}
 p{max-width:64ch;text-wrap:pretty}
 .mono,.idx{font-family:var(--f-mono);font-weight:500;font-size:.875rem;letter-spacing:.02em;font-variant-numeric:tabular-nums}
@@ -147,10 +147,10 @@ p{max-width:64ch;text-wrap:pretty}
 .nav-foot{display:none}
 
 /* ---------- hero ---------- */
-.hero{background:var(--ink-0);color:#fff;padding-top:clamp(40px,6vw,88px);overflow:hidden;position:relative}
+.hero{background:var(--ink-0);color:#fff;padding-top:clamp(32px,4.5vw,64px);overflow:hidden;position:relative}
 .hero-top{display:grid;grid-template-columns:repeat(12,1fr);column-gap:var(--s-5);row-gap:var(--s-6);align-items:end}
 .hero-head{grid-column:1/10}
-.hero h1{grid-column:1/9;font-size:clamp(2.5rem,5.6vw,5rem)}
+.hero h1{grid-column:1/9}
 .hero-side{grid-column:9/13;display:grid;gap:var(--s-5);padding-bottom:10px}
 .hero-side p{color:var(--text-dark-2);font-size:1.125rem;line-height:1.55}
 .hero-media{margin-top:clamp(40px,5vw,72px);position:relative}
@@ -192,7 +192,7 @@ p{max-width:64ch;text-wrap:pretty}
 .svc .idx{padding-top:5px}
 
 /* ---------- termékek ---------- */
-.sec-head{display:grid;grid-template-columns:repeat(12,1fr);column-gap:var(--s-5);row-gap:var(--s-4);margin-bottom:var(--s-8);align-items:end}
+.sec-head{display:grid;grid-template-columns:repeat(12,1fr);column-gap:var(--s-5);row-gap:var(--s-4);margin-bottom:var(--s-7);align-items:end}
 .sec-head h2{grid-column:1/8}
 .sec-head .lede{grid-column:8/13}
 .sec-head--stack h2{grid-column:1/-1}
@@ -426,3 +426,158 @@ p{max-width:64ch;text-wrap:pretty}
 .dl--light,.dl--light .dl-row{border-color:var(--line)}
 .dl--light .dl-row dt{color:var(--text-2)}
 .dl--light .dl-row a:hover{color:var(--accent)}
+
+
+/* =====================================================================
+   Finomítás (2026-12): hero, szolgáltatások, termékek, speciális
+   területek, márkák, akció-sáv, rólunk, kapcsolat, mobil hívósáv
+   ===================================================================== */
+.btn--lg{min-height:58px;padding:0 28px;font-size:1.0625rem}
+.hero .year{color:var(--accent-on-dark)}
+.hero-head{grid-column:1/10}
+.hero h1{grid-column:auto;font-size:clamp(2.25rem,5.6vw,5.25rem)}
+.hero-side{grid-column:10/13;gap:var(--s-4);align-self:end}
+.hero-side p{font-size:1.0625rem}
+.hero-side .hero-note{font-size:.9375rem;color:var(--text-dark-2)}
+.hero-side .hero-note a{color:#fff;text-decoration:none;font-weight:600}
+.hero-side .btn-row{gap:10px}
+.hero-media figure{border-radius:var(--r-img) var(--r-img) 0 0}
+
+/* szolgáltatások: két kiemelt + hat kompakt */
+.feat-row{display:grid;grid-template-columns:1.4fr 1fr;gap:var(--s-6)}
+.feat{display:block;text-decoration:none}
+.feat .photo{height:clamp(240px,27vw,400px)}
+.feat-body{padding-top:var(--s-5);display:grid;gap:10px;justify-items:start}
+.feat h3{font-size:clamp(1.5rem,2.3vw,2.125rem);transition:color var(--t-fast)}
+.feat p{color:var(--text-2);max-width:48ch}
+.feat:hover h3,.feat:focus-visible h3{color:var(--accent)}
+.feat:hover .photo img,.feat:focus-visible .photo img{transform:scale(1.04)}
+.feat:hover .link .arr{transform:translateX(4px)}
+.svc-rest{display:grid;grid-template-columns:1fr 1fr;column-gap:var(--s-8);margin-top:var(--s-8);border-top:1px solid var(--ink-1)}
+.svc-rest .svc{grid-template-columns:40px 1fr auto;padding:var(--s-4) 0}
+.svc-rest .svc h3{font-size:1.1875rem}
+.svc-rest .svc p{font-size:.9375rem}
+
+/* termékek: négy elsődleges fotóval, hat másodlagos listában */
+.prod-grid{display:grid;grid-template-columns:repeat(12,1fr);gap:var(--s-7) var(--s-5)}
+.prod{display:block;text-decoration:none}
+.prod--w{grid-column:span 7}.prod--n{grid-column:span 5}
+.prod-photo{height:clamp(220px,24vw,340px)}
+.prod-body{display:grid;grid-template-columns:36px 1fr;gap:var(--s-3);padding-top:var(--s-4)}
+.prod-body .idx{padding-top:6px}
+.prod h3{font-size:clamp(1.375rem,2vw,1.75rem);margin-bottom:6px;transition:color var(--t-fast)}
+.prod p{color:var(--text-2);font-size:1rem;line-height:1.55;max-width:46ch}
+.prod:hover h3,.prod:focus-visible h3{color:var(--accent)}
+.prod:hover .photo img,.prod:focus-visible .photo img{transform:scale(1.04)}
+.mini-title{margin-top:var(--s-9);font-size:1.25rem;letter-spacing:-.01em}
+.cat-mini{display:grid;grid-template-columns:repeat(3,1fr);column-gap:var(--s-7);margin-top:var(--s-4);border-top:1px solid var(--ink-1)}
+.cat-mini a{display:grid;grid-template-columns:36px 1fr;gap:var(--s-2);padding:var(--s-4) 0;border-bottom:1px solid var(--line);text-decoration:none;transition:background-color var(--t-fast)}
+.cat-mini a:hover,.cat-mini a:focus-visible{background:linear-gradient(90deg,rgba(200,50,43,.06),transparent 70%)}
+.cat-mini b{display:block;font:700 1.125rem/1.2 var(--f-display);font-stretch:106%;letter-spacing:-.01em;margin-bottom:4px}
+.cat-mini .muted{font-size:.9375rem;line-height:1.5;display:block}
+
+/* speciális területek: fotós csempék */
+.spec-grid{grid-template-columns:repeat(2,1fr);gap:var(--s-4);border:0}
+.spec{position:relative;display:flex;flex-direction:column;justify-content:flex-end;align-items:stretch;min-height:clamp(320px,33vw,460px);padding:var(--s-6);border:0;border-radius:var(--r-img);overflow:hidden;isolation:isolate;color:#fff;text-decoration:none;background:var(--ink-2)}
+.spec:hover{background:var(--ink-2)}
+.spec-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;z-index:-2;transition:transform 1.1s var(--ease)}
+.spec::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(16,18,20,.92) 0%,rgba(16,18,20,.55) 42%,rgba(16,18,20,.05) 78%);transition:opacity var(--t-med)}
+.spec:hover .spec-img,.spec:focus-visible .spec-img{transform:scale(1.04)}
+.spec .idx{position:absolute;top:var(--s-5);right:var(--s-5);color:#fff;opacity:.85}
+.spec h3{font-size:clamp(1.5rem,2.4vw,2.125rem);margin-bottom:var(--s-2)}
+.spec p{color:#E7E6E1;font-size:1rem;line-height:1.5;max-width:44ch}
+.spec .spec-tags{margin-top:var(--s-3);font-size:.9375rem;color:rgba(255,255,255,.78);line-height:1.5}
+.spec-text{width:100%}
+
+/* márkák: hiteles logók, hajszálvonalas fal */
+.brands{display:grid;grid-template-columns:repeat(5,1fr);gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r-img);overflow:hidden}
+.brand,.brand + .brand{background:#fff;padding:var(--s-6) var(--s-5) var(--s-5);border:0;min-height:176px;justify-content:space-between;gap:var(--s-4)}
+.brand-logo{height:72px;display:flex;align-items:center}
+.brand-logo img{max-width:100%;object-fit:contain;transition:transform var(--t-med)}
+.brand:hover .brand-logo img{transform:scale(1.04)}
+.brand p{font-size:.9375rem;color:var(--text-2);line-height:1.5}
+
+/* akciók: halk sáv, ha nincs ellenőrzött ajánlat */
+.promo-slim{border-block:1px solid var(--line);background:var(--paper)}
+.promo-in{display:flex;flex-wrap:wrap;align-items:center;gap:var(--s-3) var(--s-6);padding-block:var(--s-5)}
+.promo-in h2{font-size:1.25rem;letter-spacing:-.01em}
+.promo-in p{flex:1 1 320px;color:var(--text-2);font-size:1rem;max-width:none}
+.offer-empty{padding:var(--s-6);background:var(--white);border-radius:var(--r-img)}
+.offer-empty h2,.offer-empty h3{font-size:1.375rem}
+
+/* rólunk */
+.about{align-items:start}
+.about-media{grid-column:1/8;gap:var(--s-4);order:1}
+.about-copy{grid-column:9/13;order:2;gap:var(--s-4)}
+.about-media .photo.about-main{aspect-ratio:4/3;width:auto;justify-self:stretch}
+.about-pair{display:grid;grid-template-columns:1fr 1fr;gap:var(--s-4)}
+.about-media .about-pair .photo,.about-media .about-pair .photo + .photo{aspect-ratio:3/2;width:auto;justify-self:stretch}
+.about-copy .year-big,.year-big{font:750 clamp(5rem,10vw,9rem)/.82 var(--f-display);font-stretch:112%;letter-spacing:-.05em;color:var(--ink-1);margin-bottom:var(--s-3)}
+.about-copy h2{font-size:clamp(1.625rem,2.6vw,2.25rem)}
+.about-copy p{font-size:1.0625rem}
+
+/* kapcsolat */
+.contact-main{grid-column:1/7;gap:var(--s-6)}
+.callblock{display:grid;gap:var(--s-4);padding:var(--s-6);background:var(--ink-2);border-radius:var(--r-img);justify-items:start}
+.callblock-label{font:500 .875rem/1.3 var(--f-mono);letter-spacing:.04em;color:var(--text-dark-2);max-width:none}
+.bigphone{font-size:clamp(1.9rem,4.6vw,3.75rem)}
+.dl-row dt{text-transform:none;letter-spacing:.02em;font-size:.875rem}
+
+/* belső oldal: fotós részletblokk */
+.detail--photo .detail-photo{grid-column:2/7;grid-row:2;aspect-ratio:16/10;margin-top:var(--s-2)}
+.detail--photo h2{grid-row:1}
+.detail--photo .body{grid-row:1/3}
+
+/* mobil hívósáv */
+.callbar{display:none}
+
+@media (max-width:1080px){
+  .hero-head{grid-column:1/-1}
+  .hero-side{grid-column:1/-1;max-width:560px}
+  .feat-row{grid-template-columns:1fr 1fr}
+  .about-media,.about-copy{grid-column:1/-1;order:0}
+  .about-copy{order:-1}
+  .contact-main{grid-column:1/-1}
+  .detail--photo .detail-photo,.detail--photo .body{grid-column:1/-1;grid-row:auto}
+  .brands{grid-template-columns:repeat(6,1fr)}
+  .brand,.brand + .brand{grid-column:span 2}
+  .brand:nth-child(n+4),.brand + .brand:nth-child(n+4){grid-column:span 3}
+  .cat-mini{grid-template-columns:repeat(2,1fr)}
+  .prod--w,.prod--n{grid-column:span 6}
+}
+@media (max-width:820px){
+  .feat-row{grid-template-columns:1fr;gap:var(--s-7)}
+  .feat .photo{height:auto;aspect-ratio:4/3}
+  .svc-rest{grid-template-columns:1fr;margin-top:var(--s-7)}
+  .prod--w,.prod--n{grid-column:1/-1}
+  .prod-photo{height:auto;aspect-ratio:16/10}
+  .spec-grid{grid-template-columns:1fr}
+  .spec{min-height:340px;padding:var(--s-5)}
+  .cat-mini{grid-template-columns:1fr}
+  .year-big{font-size:clamp(4.5rem,22vw,6.5rem)}
+  body{padding-bottom:calc(64px + env(safe-area-inset-bottom))}
+  .callbar{position:fixed;left:0;right:0;bottom:0;z-index:45;display:flex;align-items:center;justify-content:space-between;gap:12px;min-height:calc(60px + env(safe-area-inset-bottom));padding:0 var(--gutter) env(safe-area-inset-bottom);background:var(--accent);color:#fff;text-decoration:none;font-weight:600;font-size:1.0625rem;box-shadow:0 -6px 24px rgba(16,18,20,.18)}
+  .callbar svg{width:22px;height:22px;flex:none}
+  .callbar span{margin-right:auto;margin-left:10px}
+  .callbar b{font-weight:600}
+  body.menu-open .callbar{display:none}
+}
+@media (max-width:620px){
+  .brands{grid-template-columns:1fr 1fr}
+  .brand,.brand + .brand,.brand:nth-child(n+4),.brand + .brand:nth-child(n+4){grid-column:auto;min-height:150px;padding:var(--s-5) var(--s-4)}
+  .brand:nth-child(5){grid-column:1/-1}
+  .callblock{padding:var(--s-5)}
+  .about-pair{grid-template-columns:1fr 1fr}
+  .promo-in{padding-block:var(--s-4)}
+}
+@media (max-width:820px){
+  .spec{min-height:380px}
+  .spec::after{background:linear-gradient(0deg,rgba(16,18,20,.95) 0%,rgba(16,18,20,.78) 50%,rgba(16,18,20,.08) 85%)}
+}
+@media (max-width:620px){
+  .brands > .brand:nth-child(5){grid-column:1/-1;min-height:130px}
+}
+
+/* logó: egysoros szójel */
+.logo b{white-space:nowrap;font-stretch:108%;letter-spacing:-.025em}
+@media (max-width:380px){h1,.hero h1,.page-hero h1{font-size:1.75rem}}
