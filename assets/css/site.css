@@ -422,3 +422,7 @@ p{max-width:64ch;text-wrap:pretty}
   h2{font-size:1.75rem;font-stretch:96%;hyphens:auto;-webkit-hyphens:auto}
   .hero-eyebrow{font-size:.75rem;letter-spacing:0;white-space:nowrap}
 }
+.site-footer .logo span i{color:var(--accent-on-dark)}
+.dl--light,.dl--light .dl-row{border-color:var(--line)}
+.dl--light .dl-row dt{color:var(--text-2)}
+.dl--light .dl-row a:hover{color:var(--accent)}
